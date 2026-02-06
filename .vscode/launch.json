@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Launch Library System",
+      "request": "launch",
+      "mainClass": "application.Main",
+      "vmArgs": "--module-path \"C:\\Program Files\\javafx-sdk-25.0.2\\lib;${workspaceFolder}\\lib\\mysql-connector-j-8.0.33.jar\" --add-modules javafx.controls,javafx.fxml"
+    }
+  ]
+}
